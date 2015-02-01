@@ -5,6 +5,12 @@ IRCBee
 ------
 The IRCBee interfaces with Internet Relay Chat servers. It acts as a client and enables you to receive and send messages on IRC.
 
+##### Events:
+ * [x] Message received
+
+##### Actions:
+ * [x] Send message
+
 CronBee
 -------
 CronBee triggers events in certain intervals - just like the real cron on Unix machines.
