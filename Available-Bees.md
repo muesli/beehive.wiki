@@ -43,6 +43,24 @@ Triggers events when a build job's state changes and offers an action to trigger
 ##### Actions:
  * [x] Trigger build
 
+#### [[NagiosBee]]
+Watches a Nagios instance for status changes and triggers events accordingly.
+
+##### Events:
+ * [x] Status changed
+
+#### [[RSSBee]]
+Polls RSS feeds and fires events when new feed items have been found.
+
+##### Events:
+ * [x] New feed item
+
+#### [[TimeBee]]
+A bee that fires events at given timestamps.
+
+##### Events:
+ * [x] Timer triggered
+
 
 ## Special Duty Bees
 
@@ -57,3 +75,27 @@ HueBee is able to talk to the Philips Hue bridge, enabling you to turn your ligh
 
 ##### Actions:
  * [x] Turn on/off light
+
+#### [[NotificationBee]]
+Provides an action to trigger freedesktop.org notifications.
+
+##### Actions:
+ * [x] Notify
+
+#### [[SerialBee]]
+SerialBee reads and writes from tty/serial (COM port) devices.
+
+##### Events:
+ * [x] Line received
+
+##### Actions:
+ * [x] Send text 
+
+#### [[SpaceAPIBee]]
+A bee that connects to a SpaceAPI instance, usually run in hacker spaces.
+
+##### Events:
+ * [x] Status of the space has changed
+
+##### Actions:
+ * [x] Query current space status
