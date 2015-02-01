@@ -1,16 +1,31 @@
-Make sure you have a working Go environment. See the [install instructions](http://golang.org/doc/install.html).
+## Step 1 - Install Go
+Make sure you have a working Go environment. Follow the official [install instructions](http://golang.org/doc/install.html).
 
-First of all you need to checkout the source code:
+## Step 2 - Clone the repository
+First of all you need to download the source code by cloning the Beehive repository:
 
-    git clone git://github.com/muesli/beehive.git
-    cd beehive
+```shell
+git clone git://github.com/muesli/beehive.git
+cd beehive
+```
 
 Now we need to get the required dependencies:
 
-    go get -v
+```shell
+go get -v
+```
 
-Let's build beehive:
+Let's build Beehive:
 
-    go build
+```shell
+go build
+```
 
-Run beehive -help to see a full list of options!
+At this point you should be able to run Beehive:
+
+```shell
+./beehive -help
+```
+
+## Step 3 - Create a configuration
+Now that you've built Beehive, it's time to create a basic configuration to see it in action. Follow our [[Configuration]] wiki page.
