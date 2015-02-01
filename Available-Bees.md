@@ -61,6 +61,32 @@ A bee that fires events at given timestamps.
 ##### Events:
  * [x] Timer triggered
 
+#### [[TumblrBee]]
+The TumblrBee allows you to post new texts and quotes to a Tumblr blog.
+
+##### Actions:
+ * [x] Post text
+ * [x] Post quote
+
+#### [[TwitterBee]]
+Fires events when new mentions have been found and allows you to post new tweets.
+
+##### Events:
+ * [x] New mention found
+
+##### Actions:
+ * [x] Post tweet
+
+#### [[WebBee]]
+A tiny HTTP server ready to receive GET or POST requests, which cause events to be fired accordingly. It also allows you to send POST requests with JSON data to other servers yourself. 
+
+##### Events:
+ * [x] GET request received
+ * [x] POST request received
+
+##### Actions:
+ * [x] POST request with JSON data
+
 
 ## Special Duty Bees
 
