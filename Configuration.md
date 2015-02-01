@@ -4,13 +4,13 @@ Pick one, edit it to your needs and store it as 'beehive.conf'. beehive looks fo
 configuration file in its current working directory. Alternatively, you can specify a different config file using the -config option.
 
 #### Detailed
-The configuration file, beehive.conf by default, is a JSON file that consists of two parts: Bees and Chains
+The configuration file, beehive.conf by default, is a JSON file that consists of two parts: Bees and Chains.
 
 Bees are pieces of Go code that can communicate with some service. 
 
 * you could have a Bee that sits in your IRC channel and responds to certain commands.
-* you could have a Bee that hooks into your Instagram account and auto-tweets all of your photos
-* you could have a Bee that hooks into cron, and sends an email with the a command's status every N hours of the day
+* you could have a Bee that hooks into your Instagram account and auto-tweets all of your photos.
+* you could have a Bee that hooks into cron, and sends an email with a command's status every N hours of the day.
 
 Bees consist of four parts:
 
@@ -57,7 +57,7 @@ Chains define what your Bees do, your configuration can have one or more Chains.
 Chains consist of four parts:
 
 1. "Name"        : the name of your Chain
-2. "Description" : a decription of what this Chain does
+2. "Description" : a description of what this Chain does
 3. "Event"       : the Event to "listen" for
 4. "Elements"    : an array of Filters to apply to, and Actions to take when your Event occurs
 
