@@ -1,5 +1,3 @@
-# Installation
-
 Make sure you have a working Go environment. See the [install instructions](http://golang.org/doc/install.html).
 
 First of all you need to checkout the source code:
