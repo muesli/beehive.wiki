@@ -2,19 +2,19 @@ This page provides an overview of all available Bees.
 
 ## Common Bees
 
-### [[CronBee]]
+#### [[CronBee]]
 CronBee triggers events in certain intervals - just like the real cron on Unix machines.
 
-### [[EMailBee]]
+#### [[EMailBee]]
 This bee is able to send emails.
 
 ##### Actions:
  * [x] Send email
 
-### [[HTMLExtractBee]]
+#### [[HTMLExtractBee]]
 Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
 
-### [[IRCBee]]
+#### [[IRCBee]]
 The IRCBee interfaces with Internet Relay Chat servers. It acts as a client and enables you to receive and send messages on IRC.
 
 ##### Events:
@@ -25,7 +25,7 @@ The IRCBee interfaces with Internet Relay Chat servers. It acts as a client and 
  * [x] Join channel
  * [x] Part channel
 
-### [[JabberBee]]
+#### [[JabberBee]]
 This bee connects to an XMPP/Jabber server, triggering events on incoming messages as well as offering an action to send messages.
 
 ##### Events:
@@ -34,7 +34,7 @@ This bee connects to an XMPP/Jabber server, triggering events on incoming messag
 ##### Actions:
  * [x] Send message
 
-### [[JenkinsBee]]
+#### [[JenkinsBee]]
 Triggers events when a build job's state changes and offers an action to trigger new builds on a Jenkins CI.
 
 ##### Events:
@@ -44,15 +44,15 @@ Triggers events when a build job's state changes and offers an action to trigger
  * [x] Trigger build
 
 
-### Special Duty Bees
+## Special Duty Bees
 
-### [[AnelPowerCtrlBee]]
+#### [[AnelPowerCtrlBee]]
 Anel PowerCtrls are network-enabled power sockets. This bee lets you turn on/off those remote power sockets.
 
-### [[EFABee]]
+#### [[EFABee]]
 A Bee that can query EFA (Elektronische Fahrplan Auskunft) APIs for train and bus schedules.
 
-### [[HueBee]]
+#### [[HueBee]]
 HueBee is able to talk to the Philips Hue bridge, enabling you to turn your lights on or off, and even to change their colors.
 
 ##### Actions:
