@@ -5,6 +5,9 @@ This page provides an overview of all available Bees.
 #### [[CronBee]]
 CronBee triggers events in certain intervals - just like the real cron on Unix machines.
 
+##### Events:
+ * [x] Timer triggered
+
 #### [[EMailBee]]
 This bee is able to send emails.
 
@@ -13,6 +16,12 @@ This bee is able to send emails.
 
 #### [[HTMLExtractBee]]
 Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
+
+##### Events:
+ * [x] Information extracted
+
+##### Actions:
+ * [x] Extract information from website
 
 #### [[IRCBee]]
 The IRCBee interfaces with Internet Relay Chat servers. It acts as a client and enables you to receive and send messages on IRC.
