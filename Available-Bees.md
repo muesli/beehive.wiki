@@ -102,8 +102,17 @@ A tiny HTTP server ready to receive GET or POST requests, which cause events to 
 #### [[AnelPowerCtrlBee]]
 Anel PowerCtrls are network-enabled power sockets. This bee lets you turn on/off those remote power sockets.
 
+##### Actions:
+ * [x] Turn on/off power socket
+
 #### [[EFABee]]
 A Bee that can query EFA (Elektronische Fahrplan Auskunft) APIs for train and bus schedules.
+
+##### Events:
+ * [x] Departure for stop found
+
+##### Actions:
+ * [x] Retrieve next departures for a stop
 
 #### [[HueBee]]
 HueBee is able to talk to the Philips Hue bridge, enabling you to turn your lights on or off, and even to change their colors.
