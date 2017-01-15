@@ -136,6 +136,7 @@ HueBee is able to talk to the Philips Hue bridge, enabling you to turn your ligh
 
 ##### Actions:
  * [x] Turn on/off light
+ * [x] Set color on light
 
 #### [[NotificationBee]]
 Provides an action to trigger freedesktop.org notifications.
