@@ -108,9 +108,6 @@ A bee that allows to send messages through Telegram using Telegram's API and bot
 #### [[TransmissionBee]]
 A bee that allows to add torrents/magnets using Telegram's bot.
 
-##### Events:
- * [x] Read torrents/magnets from Telegram.
-
 ##### Actions:
  * [x] Add torrents to Transmission Daemon using Transmission API.
 
