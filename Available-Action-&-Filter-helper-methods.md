@@ -1,33 +1,33 @@
-String helpers:
+# String helpers
 
-Left
-Mid
-Right
-Last
-Contains
-ContainsAny
-Count
-EqualFold
-HasPrefix
-HasSuffix
-Index
-IndexAny
-Join
-LastIndex
-LastIndexAny
-Repeat
-Replace
-Split
-SplitAfter
-SplitAfterN
-SplitN
-Title
-ToLower
-ToTitle
-ToUpper
-Trim
-TrimLeft
-TrimPrefix
-TrimRight
-TrimSpace
-TrimSuffix
+* Left
+* Mid
+* Right
+* Last
+* Contains
+* ContainsAny
+* Count
+* EqualFold
+* HasPrefix
+* HasSuffix
+* Index
+* IndexAny
+* Join
+* LastIndex
+* LastIndexAny
+* Repeat
+* Replace
+* Split
+* SplitAfter
+* SplitAfterN
+* SplitN
+* Title
+* ToLower
+* ToTitle
+* ToUpper
+* Trim
+* TrimLeft
+* TrimPrefix
+* TrimRight
+* TrimSpace
+* TrimSuffix
