@@ -5,8 +5,8 @@
 * [[Configuration]]
 * [[Examples]]
 
-### The Bees
-* [[Available Bees]]
+### The Hives
+* [[Available Hives]]
 
 ### Beehive Development
 To be written.
