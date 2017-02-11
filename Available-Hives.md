@@ -1,0 +1,160 @@
+This page provides an overview of all available Hives.
+
+## Common Hives
+
+#### [[Cron]]
+Cron triggers events in certain intervals - just like the real cron on Unix machines.
+
+##### Events:
+ * [x] Timer triggered
+
+#### [[Email]]
+This hive is able to send emails.
+
+##### Actions:
+ * [x] Send email
+
+#### [[HTMLExtract]]
+Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
+
+##### Events:
+ * [x] Information extracted
+
+##### Actions:
+ * [x] Extract information from website
+
+#### [[IRC]]
+The IRC-hive interfaces with Internet Relay Chat servers. It acts as a client and enables you to receive and send messages on IRC.
+
+##### Events:
+ * [x] Message received
+
+##### Actions:
+ * [x] Send message
+ * [x] Join channel
+ * [x] Part channel
+
+#### [[Jabber]]
+This hive connects to an XMPP/Jabber server, triggering events on incoming messages as well as offering an action to send messages.
+
+##### Events:
+ * [x] Message received
+
+##### Actions:
+ * [x] Send message
+
+#### [[Jenkins]]
+Triggers events when a build job's state changes and offers an action to trigger new builds on a Jenkins CI.
+
+##### Events:
+ * [x] Status changed
+
+##### Actions:
+ * [x] Trigger build
+
+#### [[Nagios]]
+Watches a Nagios instance for status changes and triggers events accordingly.
+
+##### Events:
+ * [x] Status changed
+
+#### [[RSS]]
+Polls RSS feeds and fires events when new feed items have been found.
+
+##### Events:
+ * [x] New feed item
+
+#### [[Time]]
+A hive that can fire events at given timestamps.
+
+##### Events:
+ * [x] Timer triggered
+
+#### [[Tumblr]]
+Allows you to post new texts and quotes to a Tumblr blog.
+
+##### Actions:
+ * [x] Post text
+ * [x] Post quote
+
+#### [[Twitter]]
+Fires events when new mentions have been found and allows you to post new tweets.
+
+##### Events:
+ * [x] New mention found
+
+##### Actions:
+ * [x] Post tweet
+
+#### [[Web]]
+A tiny HTTP server ready to receive GET or POST requests, which cause events to be fired accordingly. It also allows you to send POST requests with JSON data to other servers yourself. 
+
+##### Events:
+ * [x] GET request received
+ * [x] POST request received
+
+##### Actions:
+ * [x] POST request with JSON data
+
+#### [[Telegram]]
+Allows to send messages through Telegram using Telegram's API and bots.
+
+##### Events:
+ * [x] Read messages from Telegram's bot.
+
+##### Actions:
+ * [x] Send messages to a Telegram chat.
+
+#### [[Transmission]]
+Allows to add torrents/magnets using Telegram's bot.
+
+##### Actions:
+ * [x] Add torrents to Transmission Daemon using Transmission API.
+
+## Special Duty Hives
+
+#### [[AnelPowerCtrl]]
+Anel PowerCtrls are network-enabled power sockets. This hive lets you turn on/off those remote power sockets.
+
+##### Actions:
+ * [x] Turn on/off power socket
+
+#### [[EFA]]
+Query EFA (Elektronische Fahrplan Auskunft) APIs for train and bus schedules.
+
+##### Events:
+ * [x] Departure for stop found
+
+##### Actions:
+ * [x] Retrieve next departures for a stop
+
+#### [[Hue]]
+Allows you to talk to the Philips Hue bridge, enabling you to turn your lights on or off, and even to change their colors.
+
+##### Actions:
+ * [x] Turn on/off light
+ * [x] Set color on light
+
+#### [[Notification]]
+Provides an action to trigger freedesktop.org notifications.
+
+##### Actions:
+ * [x] Notify
+
+#### [[Serial]]
+Reads and writes from tty/serial (COM port) devices.
+
+##### Events:
+ * [x] Line received
+
+##### Actions:
+ * [x] Send text 
+
+#### [[SpaceAPI]]
+Connects to a SpaceAPI instance, usually run in hacker spaces.
+
+##### Events:
+ * [x] Status of the space has changed
+
+##### Actions:
+ * [x] Query current space status
