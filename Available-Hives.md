@@ -85,7 +85,7 @@ Allows you to post new texts and quotes to a Tumblr blog.
  * [x] Post quote
 
 #### [[Twitter]]
-Fires events for new events in your timeline and allows you to post new tweets.
+Reacts to new events in your timeline and allows you to post new tweets.
 
 ##### Events:
  * [x] Someone sent you a direct message
