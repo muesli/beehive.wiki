@@ -122,10 +122,10 @@ Allows to send messages through Telegram using Telegram's API and bots.
  * [x] Send messages to a Telegram chat.
 
 #### [[Transmission]]
-Allows to add torrents/magnets using Telegram's bot.
+Allows to add torrents/magnets to a Transmission daemon
 
 ##### Actions:
- * [x] Add torrents to Transmission Daemon using Transmission API.
+ * [x] Add a torrent/magnet URL
 
 ## Special Duty Hives
 
