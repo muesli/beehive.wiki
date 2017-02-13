@@ -64,6 +64,13 @@ Polls RSS feeds and fires events when new feed items have been found.
 ##### Events:
  * [x] New feed item
 
+#### [[Simplepush]]
+This hive is able to send push notifications to Android (via the [Simplepush app](https://simplepush.io)).  
+Push notifications can optionally be end-to-end encrypted.
+
+##### Actions:
+ * [x] Send (encrypted) push notification
+
 #### [[Time]]
 A hive that can fire events at given timestamps.
 
