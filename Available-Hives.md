@@ -85,13 +85,22 @@ Allows you to post new texts and quotes to a Tumblr blog.
  * [x] Post quote
 
 #### [[Twitter]]
-Fires events when new mentions have been found and allows you to post new tweets.
+Fires events for new events in your timeline and allows you to post new tweets.
 
 ##### Events:
- * [x] New mention found
+ * [x] Someone sent you a direct message
+ * [x] You tweeted something
+ * [x] You liked/unliked a tweet
+ * [x] You retweeted something
+ * [x] Someone you follow tweeted
+ * [x] Someone retweeted you
+ * [x] Someone mentioned you
+ * [x] Someone liked/unliked one of your tweets
 
 ##### Actions:
  * [x] Post tweet
+ * [x] Follow someone
+ * [x] Unfollow someone
 
 #### [[Web]]
 A tiny HTTP server ready to receive GET or POST requests, which cause events to be fired accordingly. It also allows you to send POST requests with JSON data to other servers yourself. 
