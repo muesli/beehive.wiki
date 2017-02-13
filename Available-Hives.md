@@ -71,11 +71,26 @@ Push notifications can optionally be end-to-end encrypted.
 ##### Actions:
  * [x] Send (encrypted) push notification
 
+#### [[Telegram]]
+Allows to send messages through Telegram using Telegram's API and bots.
+
+##### Events:
+ * [x] Read messages from Telegram's bot.
+
+##### Actions:
+ * [x] Send messages to a Telegram chat.
+
 #### [[Time]]
 A hive that can fire events at given timestamps.
 
 ##### Events:
  * [x] Timer triggered
+
+#### [[Transmission]]
+Allows to add torrents/magnets to a Transmission daemon
+
+##### Actions:
+ * [x] Add a torrent/magnet URL
 
 #### [[Tumblr]]
 Allows you to post new texts and quotes to a Tumblr blog.
@@ -111,21 +126,6 @@ A tiny HTTP server ready to receive GET or POST requests, which cause events to 
 
 ##### Actions:
  * [x] POST request with JSON data
-
-#### [[Telegram]]
-Allows to send messages through Telegram using Telegram's API and bots.
-
-##### Events:
- * [x] Read messages from Telegram's bot.
-
-##### Actions:
- * [x] Send messages to a Telegram chat.
-
-#### [[Transmission]]
-Allows to add torrents/magnets to a Transmission daemon
-
-##### Actions:
- * [x] Add a torrent/magnet URL
 
 ## Special Duty Hives
 
