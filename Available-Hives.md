@@ -99,6 +99,12 @@ Allows you to post new texts and quotes to a Tumblr blog.
  * [x] Post text
  * [x] Post quote
 
+#### [[Twilio]]
+Lets you send SMS to mobile phones.
+
+##### Actions:
+ * [x] Send an SMS
+
 #### [[Twitter]]
 Reacts to new events in your timeline and allows you to post new tweets.
 
