@@ -14,6 +14,27 @@ This hive is able to send emails.
 ##### Actions:
  * [x] Send email
 
+#### [[GitHub]]
+This hive is able to connect to GitHub.
+
+##### Events:
+ * [x] Someone pushed to a repository
+ * [x] New commits in a repository
+ * [x] Someone starred a repository
+ * [x] Someone forked a repository
+ * [x] A new issue was opened
+ * [x] An issue was closed
+ * [x] Someone commented on an issue
+ * [x] A new PR was opened
+ * [x] A PR was closed
+ * [x] Someone commented on a PR
+
+##### Actions:
+ * [x] Follow a user
+ * [x] Unfollow a user
+ * [x] Star a repository
+ * [x] Unstar a repository
+
 #### [[HTMLExtract]]
 Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
 
