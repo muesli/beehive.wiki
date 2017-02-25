@@ -2,8 +2,16 @@
 
 Actions are methods a Bee offers you and which can get called by one of your [[Chains]]. Just like [[Events]] get triggered with a set of parameters, Actions expect you to pass a set of parameters to them.
 
-Each Action will require different parameters. Just as an example, there's [[TwitterBee]]'s ```tweet``` Action, which expects only one parameter, called ```status```. Whatever you set this parameter to, when ```tweet``` gets called, it will post a new tweet with its value.
+Each Action will require different parameters. Just as an example, there's [[TwitterBee]]'s ```tweet``` Action, which expects only one parameter, called ```status```. Whatever you set this parameter to, when ```tweet``` gets called, it will post a new tweet with that value.
 
-## Manipulating Parameters
+## Referencing Event Parameters
 
-Naturally it would be pretty boring if you could only set a fixed value for each Action parameter in your Chain. That's why you can reference all of the Event's parameters, too, and even manipulate their values. 
+Naturally it would be pretty boring if you could only set a fixed value for each Action parameter in your Chain. That's why you can reference all of the Event's parameters, too.
+
+Let's say you have a Chain, which connects RSSBee's ```new_item``` Event with TwitterBee's ```tweet``` Event. In other words: whenever there's a new item added to the RSS feed, you want to post a new tweet. Let's set the ```tweet``` Action's ```status``` parameter to something meaningful:
+
+```
+RSS feed updated: {{.title}}
+```
+
+```{{.title}}``` will get replaced by the content of the Event parameter called ```title```. So if there's a new RSS feed item with the title ```Just a test```, this will post a tweet with the content ```RSS feed updated: Just a test```.
