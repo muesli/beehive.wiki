@@ -2,7 +2,7 @@
 
 Whenever an Event occurs, all of the Filters you defined in a Chain get executed with the data the Event provided. Only if the Event passes all of the Filters, the configured Actions in this Chain get then executed.
 
-## A simple Filter
+## A Simple Filter
 
 Let's assume you want to filter an Event which provides a string parameter called ```text```, and you only want to execute your Chain if it matches the string ```important```. You would define a filter with the following value:
 
@@ -54,7 +54,7 @@ With the ```HasPrefix``` method you can check if a ```string``` parameter starts
 {{test HasPrefix .text "abc"}}
 ```
 
-### Examples for ```string``` parameters:
+## Further Examples for ```string``` Parameters:
 
 ```
 {{test eq .text "abc"}}
