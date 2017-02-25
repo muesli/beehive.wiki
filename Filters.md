@@ -1,8 +1,60 @@
-# Filters
+# What are Filters?
 
 Whenever an Event occurs, all of the Filters you defined in a Chain get executed with the data the Event provided. Only if the Event passes all of the Filters, the configured Actions in this Chain get then executed.
 
-### Examples
+## A simple Filter
+
+Let's assume you want to filter an Event which provides a string parameter called ```text```, and you only want to execute your Chain if it matches the string ```important```. You would define a filter with the following value:
+
+```
+{{test eq .text "important"}}
+```
+
+Simple, right? You call the test method ```eq``` (which stands for equals) and give it two values to compare. The first one is the Event parameter ```text```. Note that Event parameters are always prefixed by a dot character. The second value is the string ```important```.
+
+If you'd wanted to check for the opposite, a parameter not matching a certain value, you would use the test method ```ne``` (not equals):
+
+```
+{{test ne .text "unimportant"}}
+```
+
+You can also compare other data types, like numbers:
+
+```
+{{test eq .number 42}}
+```
+
+If you want to check for a number parameter being lower than a certain value, there's the ```lt``` (lower than) method:
+
+```
+{{test lt .number 42}}
+```
+
+Similarly there are ```le``` (lower or equal to), ```gt``` (greater than) and ```ge``` (greater or equal to) methods.
+
+## Advanced Filters
+
+Beehive provides you with a set of Template Helper functions, which you can use on Event parameters. Let's create a Filter that passes, if the lower-case version of the parameter ```text``` is equal to ```important```:    
+
+```
+{{test eq (ToLower .text) "important"}}
+```
+
+The ```ToLower``` method returns the lower-case version of the parameter ```text```, which then gets compared with ```important```. This Filter will pass whether ```text``` is ```important``` or ```IMPORTANT``` (or any other combination of lower- and upper-cases used).
+
+There is also a ```Contains``` method, which checks if a ```string``` parameter contains a particular value:
+
+```
+{{test Contains .text "abc"}}
+```
+
+With the ```HasPrefix``` method you can check if a ```string``` parameter starts with a particular value:
+
+```
+{{test HasPrefix .text "abc"}}
+```
+
+### Examples for ```string``` parameters:
 
 ```
 {{test eq .text "abc"}}
