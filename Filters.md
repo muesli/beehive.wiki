@@ -1,6 +1,6 @@
 # What are Filters?
 
-Whenever an Event occurs, all of the Filters you defined in a Chain get executed with the data the Event provided. Only if the Event passes all of the Filters, the configured Actions in this Chain get then executed.
+Whenever an [[Event|Events]] occurs, all of the Filters you defined in a [[Chain|Chains]] get executed with the data the Event provided. Only if the Event passes all of the Filters, the configured [[Actions]] in this Chain get then executed.
 
 ## A Simple Filter
 
