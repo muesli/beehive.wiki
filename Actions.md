@@ -8,7 +8,7 @@ Each Action will require different parameters. Just as an example, there's [[Twi
 
 Naturally it would be pretty boring if you could only set a fixed value for each Action parameter in your Chain. That's why you can reference all of the Event's parameters, too.
 
-Let's say you have a Chain, which connects RSSBee's ```new_item``` Event with TwitterBee's ```tweet``` Event. In other words: whenever there's a new item added to the RSS feed, you want to post a new tweet. Let's set the ```tweet``` Action's ```status``` parameter to something meaningful:
+Let's say you have a Chain, which connects RSSBee's ```new_item``` Event with TwitterBee's ```tweet``` Action. In other words: whenever there's a new item added to the RSS feed, you want to post a new tweet. Let's set the ```tweet``` Action's ```status``` parameter to something meaningful:
 
 ```
 RSS feed updated: {{.title}}
