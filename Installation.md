@@ -18,7 +18,7 @@ go get -v
 Let's build Beehive:
 
 ```shell
-go build
+make
 ```
 
 At this point you should be able to run Beehive:
