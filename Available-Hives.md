@@ -14,6 +14,15 @@ This hive is able to send emails.
 ##### Actions:
  * [x] Send email
 
+#### [[Exec]]
+Executes a command.
+
+#### [[Facebook]]
+Posts and reacts to events in your Facebook timeline.
+
+#### [[FSNotify]]
+Monitor filesystem paths.
+
 #### [[GitHub]]
 This hive is able to connect to GitHub.
 
@@ -35,6 +44,9 @@ This hive is able to connect to GitHub.
  * [x] Star a repository
  * [x] Unstar a repository
 
+#### [[Gitter]]
+Interact with Gitter.
+
 #### [[HTMLExtract]]
 Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
 
@@ -43,6 +55,9 @@ Extracts meta information from web sites, like the HTML title-tag, prominent ima
 
 ##### Actions:
  * [x] Extract information from website
+
+#### [[HTTP client]]
+Lets you trigger HTTP requests.
 
 #### [[IRC]]
 The IRC-hive interfaces with Internet Relay Chat servers. It acts as a client and enables you to receive and send messages on IRC.
@@ -73,11 +88,23 @@ Triggers events when a build job's state changes and offers an action to trigger
 ##### Actions:
  * [x] Trigger build
 
+#### [[Mastodon]]
+Interact with mastodon.
+
+#### [[Mumble]]
+Connects to Mumble.
+
 #### [[Nagios]]
 Watches a Nagios instance for status changes and triggers events accordingly.
 
 ##### Events:
  * [x] Status changed
+
+#### [[OpenWeatherMap]]
+Retrieves weather information from openweathermap.org.
+
+#### [[PasteBin]]
+Posts a snippet on Pastebin.
 
 #### [[RSS]]
 Polls RSS feeds and fires events when new feed items have been found.
@@ -85,12 +112,11 @@ Polls RSS feeds and fires events when new feed items have been found.
 ##### Events:
  * [x] New feed item
 
-#### [[Simplepush]]
-This hive is able to send push notifications to Android (via the [Simplepush app](https://simplepush.io)).  
-Push notifications can optionally be end-to-end encrypted.
+#### [[S3]]
+Upload files to S3 compatible storage.
 
-##### Actions:
- * [x] Send (encrypted) push notification
+#### [[Slack]]
+Connects to Slack.
 
 #### [[Telegram]]
 Allows to send messages through Telegram using Telegram's API and bots.
@@ -144,6 +170,9 @@ Reacts to new events in your timeline and allows you to post new tweets.
  * [x] Follow someone
  * [x] Unfollow someone
 
+#### [[UDP Sockets]]
+Lets you transmit data via UDP sockets.
+
 #### [[Web]]
 A tiny HTTP server ready to receive GET or POST requests, which cause events to be fired accordingly. It also allows you to send POST requests with JSON data to other servers yourself. 
 
@@ -156,11 +185,23 @@ A tiny HTTP server ready to receive GET or POST requests, which cause events to 
 
 ## Special Duty Hives
 
+#### [[AlertOver]]
+Lets you push notifications on AlertOver.
+
 #### [[AnelPowerCtrl]]
 Anel PowerCtrls are network-enabled power sockets. This hive lets you turn on/off those remote power sockets.
 
 ##### Actions:
  * [x] Turn on/off power socket
+
+#### [[CleverBot]]
+Chat with cleverbot.
+
+#### [[Cricket]]
+Triggers Events on cricket score updates.
+
+#### [[DevRant]]
+Retrieves rants from DevRant.
 
 #### [[EFA]]
 Query EFA (Elektronische Fahrplan Auskunft) APIs for train and bus schedules.
@@ -170,6 +211,9 @@ Query EFA (Elektronische Fahrplan Auskunft) APIs for train and bus schedules.
 
 ##### Actions:
  * [x] Retrieve next departures for a stop
+
+#### [[HorizonBox]]
+A bee observing the state of a UnityMedia HorizonBox.
 
 #### [[Hue]]
 Allows you to talk to the Philips Hue bridge, enabling you to turn your lights on or off, and even to change their colors.
@@ -184,6 +228,9 @@ Provides an action to trigger freedesktop.org notifications.
 ##### Actions:
  * [x] Notify
 
+#### [[PushOver]]
+Send pushover notifications.
+
 #### [[Serial]]
 Reads and writes from tty/serial (COM port) devices.
 
@@ -192,6 +239,13 @@ Reads and writes from tty/serial (COM port) devices.
 
 ##### Actions:
  * [x] Send text 
+
+#### [[Simplepush]]
+This hive is able to send push notifications to Android (via the [Simplepush app](https://simplepush.io)).  
+Push notifications can optionally be end-to-end encrypted.
+
+##### Actions:
+ * [x] Send (encrypted) push notification
 
 #### [[SpaceAPI]]
 Connects to a SpaceAPI instance, usually run in hacker spaces.
