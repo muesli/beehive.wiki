@@ -15,6 +15,7 @@
 * Join
 * LastIndex
 * LastIndexAny
+* Matches
 * Repeat
 * Replace
 * Split
