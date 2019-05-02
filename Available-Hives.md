@@ -106,6 +106,21 @@ Retrieves weather information from openweathermap.org.
 #### [[PasteBin]]
 Posts a snippet on Pastebin.
 
+#### [[Prometheus]]
+Allows for exposing arbitrary metrics to a Prometheus server, providing a "/metrics" page.
+
+##### Actions:
+ * [x] Increment a counter
+ * [x] Add a value to a counter
+ * [x] Set the value of a gauge
+ * [x] Increment a gauge
+ * [x] Decrement a gauge
+ * [x] Add a value to a gauge
+ * [x] Subtract a value from a gauge
+ * [x] Set the value of a gauge to the current UNIX timestamp
+ * [x] Record an observation to a histogram
+ * [x] Record an observation to a summary
+
 #### [[RSS]]
 Polls RSS feeds and fires events when new feed items have been found.
 
