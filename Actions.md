@@ -15,3 +15,9 @@ RSS feed updated: {{.title}}
 ```
 
 ```{{.title}}``` will get replaced by the content of the Event parameter called ```title```. So if there's a new RSS feed item with the title ```Just a test```, this will post a tweet with the content ```RSS feed updated: Just a test```.
+
+RSSBee also has access to the links in RSS feed entries. In order to access a specific array index in the `.links` parameter, you can use the `Index` action helper: `{{index .links 0}}`
+
+```
+RSS feed updated: {{.title}} {{index .links 0}}
+```
