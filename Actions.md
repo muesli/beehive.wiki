@@ -33,3 +33,9 @@ And you can set the light brightness via:
 ```
 {{index (Split .contents " ") 2}}
 ```
+
+Likewise, if you had a Discord Bot that took messages with the ".mastodon" prefix and shipped them to Mastodon, you could strip the ".mastodon" prefix with:
+
+```
+{{(Replace .contents ".mastodon" "" 1)}}
+```
