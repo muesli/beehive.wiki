@@ -22,8 +22,14 @@ RSSBee also has access to the links in RSS feed entries. In order to access a sp
 RSS feed updated: {{.title}} {{index .links 0}}
 ```
 
-More advanced actions can contain helper functions as well.  For instance, if you have a discord bot with a single argument (i.e. ".light red", for a chain involving discord and Philips Hue), you can set the light color in the chain via:
+More advanced actions can contain helper functions as well.  For instance, if you have a discord bot with multiple arguments (i.e. ".light red 255", for a chain involving discord and Philips Hue), you can set the light color in the chain via:
 
 ```
 {{index (Split .contents " ") 1}}
+```
+
+And you can set the light brightness via:
+
+```
+{{index (Split .contents " ") 2}}
 ```
