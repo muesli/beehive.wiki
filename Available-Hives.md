@@ -121,6 +121,11 @@ Allows for exposing arbitrary metrics to a Prometheus server, providing a "/metr
  * [x] Record an observation to a histogram
  * [x] Record an observation to a summary
 
+#### [[Rocket.Chat]]
+Connects to Rocket.Chat. It allows to send messages to a channel. Events are currently not supported.
+##### Actions:
+ * [x] send
+
 #### [[RSS]]
 Polls RSS feeds and fires events when new feed items have been found.
 
