@@ -23,6 +23,7 @@
 * SplitAfterN
 * SplitN
 * Title
+* TimeNow
 * ToLower
 * ToTitle
 * ToUpper
