@@ -85,3 +85,17 @@ This test passes when the Event parameter ```text``` in lower-case is equal to `
 {{test eq (ToUpper .text) "ABC"}}
 ```
 This test passes when the Event parameter ```text``` in upper-case is equal to ```ABC```.
+
+## Time filters with TimeNow
+
+```
+{{test eq TimeNow.Year 2020}}
+```
+
+This test passes when the current year is 2020.
+
+```
+{{test eq TimeNow.Weekday 1}}
+```
+
+This test passes every Monday (0 Sunday, 6 Saturday)
