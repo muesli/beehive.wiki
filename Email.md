@@ -1,0 +1,1 @@
+If you have a smtp server without auth (for example in a Docker container) just enter some text for username and password and remove it later (because username and password are required fields).
