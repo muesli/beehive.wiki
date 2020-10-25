@@ -1,0 +1,1 @@
+This hive currently seems to be down. See [Facebook bee setup problem](https://github.com/muesli/beehive/issues/264)
