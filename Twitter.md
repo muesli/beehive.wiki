@@ -1,0 +1,1 @@
+This hive seems to be currently down, see [100% CPU usage if using Twitter bee](https://github.com/muesli/beehive/issues/335).
