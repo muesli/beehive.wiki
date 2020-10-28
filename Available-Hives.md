@@ -18,7 +18,7 @@ This hive is able to send emails.
 Executes a command.
 
 #### [[Facebook]]
-Posts and reacts to events in your Facebook timeline.
+Currently unavailable.
 
 #### [[FSNotify]]
 Monitor filesystem paths.
@@ -174,16 +174,6 @@ Lets you send SMS to mobile phones.
 
 #### [[Twitter]]
 Reacts to new events in your timeline and allows you to post new tweets.
-
-##### Events:
- * [x] Someone sent you a direct message
- * [x] You tweeted something
- * [x] You liked/unliked a tweet
- * [x] You retweeted something
- * [x] Someone you follow tweeted
- * [x] Someone retweeted you
- * [x] Someone mentioned you
- * [x] Someone liked/unliked one of your tweets
 
 ##### Actions:
  * [x] Post tweet
