@@ -3,7 +3,7 @@ The post action now works with Facebook Pages.
 
 ## Post
 
-The action posts to a Facebook Page. Two config values are needed 
+The action posts to a Facebook Page. Two config values are needed.
 
 ### `page_id`
 
