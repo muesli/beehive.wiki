@@ -1,5 +1,7 @@
 # String helpers
 
+See: https://golang.org/pkg/text/template/
+
 * Left
 * Mid
 * Right
