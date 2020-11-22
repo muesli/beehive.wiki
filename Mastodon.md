@@ -1,4 +1,4 @@
-To create a new Mastodon Bee, go into the hive tab and press the "New Bee" button. (Clicking the square will take you to an explanation of the service)
+To create a new Mastodon Bee, go into the hive tab and press the "New Bee" button in the Mastodon hive square. (Clicking the square will take you to an explanation of the service)
 
 ![Create New bee](https://i.imgur.com/28GCvDf.png)
 
