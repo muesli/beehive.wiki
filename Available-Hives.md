@@ -37,6 +37,7 @@ This hive is able to connect to GitHub.
  * [x] A new PR was opened
  * [x] A PR was closed
  * [x] Someone commented on a PR
+ * [x] A new release was published in a repository
 
 ##### Actions:
  * [x] Follow a user
