@@ -1,0 +1,1 @@
+A cron job is used for scheduling tasks to be executed sometime in the future. This is normally used to schedule a job that is executed periodically – example, to send out a notice every morning. or sending mails every week.
