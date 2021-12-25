@@ -174,7 +174,7 @@ Lets you send SMS to mobile phones.
  * [x] Send an SMS
 
 #### [[Twitter]]
-Reacts to new events in your timeline and allows you to post new tweets.
+Reacts to new events in your timeline and allows you to post new tweets. This hive uses Twitters outdated v1.1 API. To use it, you have to "request" and elevated access. 
 
 ##### Actions:
  * [x] Post tweet
