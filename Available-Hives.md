@@ -52,10 +52,10 @@ Interact with Gitter.
 Extracts meta information from web sites, like the HTML title-tag, prominent images and more.
 
 ##### Events:
- * [x] Information extracted
+ * [x] Information extracted. In order to use HTMLExtract as an Event, you must also use HTMLExtract as an action of a different chain. For example you can create a chain Cron → HTMLExtract to regularly scrape a website and a second chain HTMLExtract → Twitter to react on the results of the scrape.
 
 ##### Actions:
- * [x] Extract information from website
+ * [x] Extract information from website.
 
 #### [[HTTP client]]
 Lets you trigger HTTP requests.
