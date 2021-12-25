@@ -234,7 +234,7 @@ Allows you to talk to the Philips Hue bridge, enabling you to turn your lights o
  * [x] Set color on light
 
 #### [[Notification]]
-Provides an action to trigger freedesktop.org notifications.
+Provides an action to trigger freedesktop.org notifications. The notification is displayed on the host beehive is running on. To get the notification on a different host, use 3rd party tools or link two beehive-instances via the http server & client hives.
 
 ##### Actions:
  * [x] Notify
