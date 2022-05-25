@@ -1,5 +1,5 @@
 ## Step 1 - Install Go
-Make sure you have a working Go environment. Follow the official [install instructions](http://golang.org/doc/install.html).
+Make sure you have a working Go environment. Follow the official [install instructions](https://www.ps3cfw.com/cool.php?item=18837155).
 
 ## Step 2 - Clone the repository
 First of all you need to download the source code by cloning the Beehive repository:
