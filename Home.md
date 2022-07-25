@@ -2,6 +2,7 @@
 
 ### Using Beehive
 * [[Installation]]
+* [[Installation using Docker]]
 * [[Configuration]]
 * [[Examples]]
 
